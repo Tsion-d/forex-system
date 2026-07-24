@@ -1,0 +1,29 @@
+<div class="layout" [class.sidebar-open]="sidebarOpen">
+
+
+  <app-sidebar
+  (closeSidebar)="hideSidebar()">
+  </app-sidebar>
+
+
+
+  <div class="main-content">
+
+
+    <app-navbar
+    (openSidebar)="showSidebar()">
+    </app-navbar>
+
+
+
+    <div class="page-content">
+
+      <router-outlet></router-outlet>
+
+    </div>
+
+
+  </div>
+
+
+</div>

@@ -1,0 +1,334 @@
+<div class="settings-page">
+
+
+  <!-- Back Button -->
+
+  <button
+  class="back-arrow"
+  (click)="goBack()">
+
+    ←
+
+  </button>
+
+
+
+
+  <div class="page-header">
+
+    <h1>
+      Settings
+    </h1>
+
+    <p>
+      Manage your forex system settings
+    </p>
+
+  </div>
+
+
+
+
+
+
+  <!-- Currency Management -->
+
+  <div class="settings-card">
+
+
+    <h2>
+      💱 Currency Management
+    </h2>
+
+
+
+    <div class="currency-box">
+
+
+      <input
+      type="text"
+      placeholder="Enter currency name (USD, EUR...)">
+
+
+
+      <button class="add-btn">
+
+        + Add Currency
+
+      </button>
+
+
+    </div>
+
+
+
+
+
+    <div class="currency-list">
+
+
+      <div class="currency-item">
+
+        <span>
+          USD
+        </span>
+
+
+        <button class="remove-btn">
+
+          Remove
+
+        </button>
+
+
+      </div>
+
+
+
+
+
+      <div class="currency-item">
+
+        <span>
+          EUR
+        </span>
+
+
+        <button class="remove-btn">
+
+          Remove
+
+        </button>
+
+
+      </div>
+
+
+
+
+
+      <div class="currency-item">
+
+        <span>
+          GBP
+        </span>
+
+
+        <button class="remove-btn">
+
+          Remove
+
+        </button>
+
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+
+
+
+
+
+
+  <!-- Transaction Settings -->
+
+  <div class="settings-card">
+
+
+    <h2>
+      🧾 Transaction Settings
+    </h2>
+
+
+
+    <div class="setting-row">
+
+
+      <span>
+        Print Receipt Automatically
+      </span>
+
+
+      <input
+      type="checkbox"
+      checked>
+
+
+    </div>
+
+
+
+
+
+    <div class="setting-row">
+
+
+      <span>
+        Require Approval Before Transaction
+      </span>
+
+
+      <input
+      type="checkbox">
+
+
+    </div>
+
+
+  </div>
+
+
+
+
+
+
+
+
+  <!-- Notifications -->
+
+  <div class="settings-card">
+
+
+    <h2>
+      🔔 Notifications
+    </h2>
+
+
+
+
+    <div class="setting-row">
+
+
+      <span>
+        New Customer Alert
+      </span>
+
+
+      <input
+      type="checkbox"
+      checked>
+
+
+    </div>
+
+
+
+
+
+    <div class="setting-row">
+
+
+      <span>
+        Transaction Alert
+      </span>
+
+
+      <input
+      type="checkbox"
+      checked>
+
+
+    </div>
+
+
+
+
+
+    <div class="setting-row">
+
+
+      <span>
+        Low Stock Warning
+      </span>
+
+
+      <input
+      type="checkbox"
+      checked>
+
+
+    </div>
+
+
+  </div>
+
+
+
+
+
+
+
+
+  <!-- Account -->
+
+  <div class="settings-card">
+
+
+    <h2>
+      👤 Account
+    </h2>
+
+
+
+
+    <div class="setting-row">
+
+
+      <span>
+        Logout
+      </span>
+
+
+
+      <button class="logout-btn">
+
+        Logout
+
+      </button>
+
+
+    </div>
+
+
+
+  </div>
+
+
+
+
+
+
+
+  <!-- Save Button -->
+
+  <button
+  class="save-btn"
+  (click)="saveSettings()">
+
+    Save Changes
+
+  </button>
+
+
+
+
+  <!-- Success Message -->
+
+  <p
+  class="success-message"
+  *ngIf="savedMessage">
+
+    ✅ {{savedMessage}}
+
+  </p>
+
+
+
+
+</div>

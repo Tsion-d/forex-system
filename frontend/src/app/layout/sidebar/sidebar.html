@@ -1,0 +1,97 @@
+<div class="sidebar">
+
+  <!-- Close Button -->
+  <button
+    class="close-btn"
+    (click)="close()">
+    ✕
+  </button>
+
+  <!-- Menu -->
+  <div class="menu">
+
+    <!-- Dashboard -->
+    <a
+      class="menu-item"
+      (click)="navigate('/dashboard')">
+
+      <span>🏠</span>
+      <span>Dashboard</span>
+
+    </a>
+
+    <!-- Customers -->
+    <a
+      class="menu-item"
+      (click)="navigate('/dashboard/customers')">
+
+      <span>👥</span>
+      <span>Customers</span>
+
+    </a>
+
+    <!-- Transactions -->
+    <a
+      class="menu-item"
+      (click)="navigate('/dashboard/transactions')">
+
+      <span>💱</span>
+      <span>Transactions</span>
+
+    </a>
+
+    <!-- Reports -->
+    <a
+      class="menu-item"
+      (click)="navigate('/dashboard/reports')">
+
+      <span>📊</span>
+      <span>Reports</span>
+
+    </a>
+
+    <!-- Stocks -->
+    <a
+      class="menu-item"
+      (click)="navigate('/dashboard/stocks')">
+
+      <span>📦</span>
+      <span>Stocks</span>
+
+    </a>
+
+  </div>
+
+  <!-- Bottom Menu -->
+<div class="bottom-menu">
+
+
+  <!-- Settings -->
+
+  <a
+  class="menu-item"
+  (click)="navigate('/dashboard/settings')">
+
+    <span>⚙️</span>
+    <span>Settings</span>
+
+  </a>
+
+
+
+
+  <!-- Logout -->
+
+  <a
+  class="menu-item"
+  (click)="logout()">
+
+    <span>🚪</span>
+    <span>Logout</span>
+
+  </a>
+
+
+</div>
+
+</div>

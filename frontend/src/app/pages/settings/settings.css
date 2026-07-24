@@ -1,0 +1,308 @@
+.settings-page {
+
+  padding:30px;
+
+  background:#f8fafc;
+
+  min-height:calc(100vh - 85px);
+
+}
+
+
+
+
+
+.back-arrow {
+
+  background:white;
+
+  color:#0f172a;
+
+  border:none;
+
+  width:38px;
+
+  height:38px;
+
+  border-radius:50%;
+
+  font-size:22px;
+
+  cursor:pointer;
+
+  box-shadow:0 3px 10px rgba(0,0,0,0.15);
+
+  margin-bottom:15px;
+
+}
+
+
+
+
+
+.back-arrow:hover {
+
+  background:#2563eb;
+
+  color:white;
+
+}
+
+
+
+
+
+
+.page-header h1 {
+
+  margin:0;
+
+  font-size:28px;
+
+  color:#0f172a;
+
+}
+
+
+
+
+
+.page-header p {
+
+  color:#64748b;
+
+}
+
+
+
+
+
+
+
+.settings-card {
+
+  background:white;
+
+  margin-top:25px;
+
+  padding:25px;
+
+  border-radius:18px;
+
+  box-shadow:0 5px 20px rgba(0,0,0,0.05);
+
+}
+
+
+
+
+
+.settings-card h2 {
+
+  margin-top:0;
+
+  color:#0f172a;
+
+}
+
+
+
+
+
+
+
+.currency-box {
+
+  display:flex;
+
+  gap:15px;
+
+}
+
+
+
+
+
+.currency-box input {
+
+  flex:1;
+
+  padding:12px;
+
+  border:1px solid #cbd5e1;
+
+  border-radius:8px;
+
+}
+
+
+
+
+
+
+button {
+
+  padding:10px 18px;
+
+  border:none;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+}
+
+
+
+
+
+
+
+.add-btn {
+
+  background:#2563eb;
+
+  color:white;
+
+}
+
+
+
+
+
+
+
+.currency-list {
+
+  margin-top:20px;
+
+}
+
+
+
+
+
+
+.currency-item {
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:15px 0;
+
+  border-bottom:1px solid #e2e8f0;
+
+}
+
+
+
+
+
+
+
+.remove-btn {
+
+  background:#dc2626;
+
+  color:white;
+
+}
+
+
+
+
+
+
+
+.setting-row {
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:15px 0;
+
+  border-bottom:1px solid #e2e8f0;
+
+}
+
+
+
+
+
+
+
+.logout-btn {
+
+  background:#dc2626;
+
+  color:white;
+
+}
+
+
+
+
+
+
+
+.save-btn {
+
+  margin-top:25px;
+
+  background:#16a34a;
+
+  color:white;
+
+  padding:14px 35px;
+
+  font-size:16px;
+
+}
+
+
+
+
+
+
+
+.success-message {
+
+  margin-top:20px;
+
+  background:#dcfce7;
+
+  color:#16a34a;
+
+  padding:12px 20px;
+
+  border-radius:10px;
+
+  width:fit-content;
+
+  font-weight:600;
+
+}
+
+
+
+
+
+
+
+@media(max-width:700px){
+
+
+.currency-box{
+
+  flex-direction:column;
+
+}
+
+
+}

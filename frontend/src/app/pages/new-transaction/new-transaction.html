@@ -1,0 +1,287 @@
+<div class="new-transaction-page">
+
+
+  <button
+  class="back-arrow"
+  (click)="goBack()">
+
+    ←
+
+  </button>
+
+
+
+  <div class="form-card">
+
+
+    <div class="form-header">
+
+      <h1>
+        New Transaction
+      </h1>
+
+      <p>
+        Create a new currency exchange transaction
+      </p>
+
+    </div>
+
+
+
+    <div class="form-grid">
+
+
+
+      <!-- Customer -->
+
+      <div class="form-group">
+
+        <label>
+          Customer
+        </label>
+
+
+        <select>
+
+          <option>
+            Select Customer
+          </option>
+
+          <option>
+            Abebe Kebede
+          </option>
+
+          <option>
+            Sara Ahmed
+          </option>
+
+        </select>
+
+      </div>
+
+
+
+
+
+      <!-- Transaction Type -->
+
+      <div class="form-group">
+
+        <label>
+          Transaction Type
+        </label>
+
+
+        <select>
+
+          <option>
+            Buy
+          </option>
+
+          <option>
+            Sell
+          </option>
+
+        </select>
+
+
+      </div>
+
+
+
+
+
+      <!-- Currency -->
+
+      <div class="form-group">
+
+        <label>
+          Currency
+        </label>
+
+
+        <<select
+[(ngModel)]="currency"
+(change)="changeCurrency()">
+
+
+  <option value="">
+    Select Currency
+  </option>
+
+
+  <option value="USD">
+    USD
+  </option>
+
+
+  <option value="EUR">
+    EUR
+  </option>
+
+
+  <option value="GBP">
+    GBP
+  </option>
+
+
+</select>
+      </div>
+
+
+
+
+
+      <!-- Amount -->
+
+      <div class="form-group">
+
+        <label>
+          Amount
+        </label>
+
+
+        <input
+        type="number"
+        placeholder="Enter amount"
+        [(ngModel)]="amount"
+        (input)="calculateTotal()">
+
+
+      </div>
+
+
+
+
+
+      <!-- Exchange Rate -->
+
+      <div class="form-group">
+
+        <label>
+          Exchange Rate
+        </label>
+
+
+        <input
+        type="number"
+        placeholder="Enter rate"
+        [(ngModel)]="exchangeRate"
+        (input)="calculateTotal()">
+
+
+      </div>
+
+
+
+
+
+      <!-- Total -->
+
+      <div class="form-group">
+
+        <label>
+          Total (ETB)
+        </label>
+
+
+        <input
+        type="number"
+        [value]="total"
+        placeholder="Calculated total"
+        readonly>
+
+
+      </div>
+
+
+
+
+
+      <!-- Payment Method -->
+
+      <div class="form-group">
+
+        <label>
+          Payment Method
+        </label>
+
+
+        <select>
+
+
+          <option>
+            Cash
+          </option>
+
+
+          <option>
+            Bank Transfer
+          </option>
+
+
+        </select>
+
+
+      </div>
+
+
+
+
+
+      <!-- Notes -->
+
+      <div class="form-group full">
+
+        <label>
+          Notes
+        </label>
+
+
+        <textarea
+        placeholder="Additional notes">
+        </textarea>
+
+
+      </div>
+
+
+
+    </div>
+
+
+
+
+
+    <div class="form-actions">
+
+
+      <button
+      class="cancel-btn"
+      (click)="goBack()">
+
+        Cancel
+
+      </button>
+
+
+
+
+
+      <button
+      class="save-btn"
+      (click)="saveTransaction()">
+
+        Save Transaction
+
+      </button>
+
+
+
+    </div>
+
+
+  </div>
+
+
+</div>

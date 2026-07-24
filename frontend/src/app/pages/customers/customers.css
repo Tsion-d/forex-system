@@ -1,0 +1,281 @@
+.customers-page {
+
+padding:30px;
+
+background:#f8fafc;
+
+min-height:calc(100vh - 85px);
+
+font-family:'Inter',sans-serif;
+
+}
+
+
+
+
+
+/* Header */
+
+.page-header {
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:25px;
+
+}
+
+
+
+.page-header h1 {
+
+margin:0;
+
+font-size:28px;
+
+color:#0f172a;
+
+}
+
+
+
+.page-header p {
+
+margin-top:8px;
+
+color:#64748b;
+
+}
+
+
+
+
+
+/* Add button */
+
+.add-btn {
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+padding:13px 22px;
+
+border-radius:12px;
+
+font-size:15px;
+
+cursor:pointer;
+
+}
+
+
+
+.add-btn:hover {
+
+background:#1d4ed8;
+
+}
+
+
+
+
+
+/* Search */
+
+.toolbar {
+
+background:white;
+
+padding:20px;
+
+border-radius:18px;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+
+margin-bottom:25px;
+
+}
+
+
+
+.search-box {
+
+display:flex;
+
+gap:12px;
+
+}
+
+
+
+.search-box input {
+
+flex:1;
+
+padding:14px;
+
+border-radius:12px;
+
+border:1px solid #e2e8f0;
+
+font-size:15px;
+
+outline:none;
+
+}
+
+
+
+.search-box input:focus {
+
+border-color:#2563eb;
+
+}
+
+
+
+
+
+.search-btn {
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+padding:0 25px;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-size:15px;
+
+}
+
+
+
+.search-btn:hover {
+
+background:#1d4ed8;
+
+}
+
+
+
+
+
+/* Table */
+
+.table-card {
+
+background:white;
+
+padding:20px;
+
+border-radius:18px;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+
+overflow:auto;
+
+}
+
+
+
+
+
+table {
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+
+
+
+
+th {
+
+text-align:left;
+
+padding:15px;
+
+color:#64748b;
+
+font-size:14px;
+
+border-bottom:1px solid #e2e8f0;
+
+}
+
+
+
+
+
+td {
+
+padding:15px;
+
+font-size:14px;
+
+color:#334155;
+
+border-bottom:1px solid #f1f5f9;
+
+}
+
+
+
+
+
+.active-status {
+
+background:#dcfce7;
+
+color:#16a34a;
+
+padding:6px 12px;
+
+border-radius:20px;
+
+font-size:13px;
+
+}
+
+
+
+
+
+.view-btn {
+
+background:#eff6ff;
+
+color:#2563eb;
+
+border:none;
+
+padding:8px 16px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
+
+
+
+.view-btn:hover {
+
+background:#dbeafe;
+
+}

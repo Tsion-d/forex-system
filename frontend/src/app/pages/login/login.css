@@ -1,0 +1,138 @@
+.login-page {
+
+  height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  background:#f8fafc;
+
+}
+
+
+.login-card {
+
+  width:400px;
+
+  background:white;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  box-shadow:0 20px 40px rgba(0,0,0,0.08);
+
+  text-align:center;
+
+}
+
+
+.logo h1 {
+
+  color:#1e40af;
+
+  font-size:36px;
+
+  margin-bottom:25px;
+
+}
+
+
+h2 {
+
+  color:#1e293b;
+
+  font-size:28px;
+
+}
+
+
+.subtitle {
+
+  color:#64748b;
+
+  margin-bottom:30px;
+
+}
+
+
+.input-group {
+
+  text-align:left;
+
+  margin-bottom:20px;
+
+}
+
+
+.input-group label {
+
+  display:block;
+
+  margin-bottom:8px;
+
+  color:#334155;
+
+}
+
+
+.input-group input {
+
+  width:100%;
+
+  padding:14px;
+
+  border-radius:10px;
+
+  border:1px solid #cbd5e1;
+
+}
+
+
+.forgot-password {
+
+  text-align:right;
+
+  margin-bottom:25px;
+
+}
+
+
+.forgot-password a {
+
+  color:#2563eb;
+
+  text-decoration:none;
+
+}
+
+
+button {
+
+  width:100%;
+
+  padding:14px;
+
+  background:#1e40af;
+
+  color:white;
+
+  border:none;
+
+  border-radius:10px;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+}
+
+
+button:hover {
+
+  background:#1d4ed8;
+
+}

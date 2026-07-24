@@ -1,0 +1,279 @@
+.new-transaction-page {
+
+  padding:30px;
+
+  background:#f8fafc;
+
+  min-height:calc(100vh - 85px);
+
+  font-family:'Inter', sans-serif;
+
+}
+
+
+/* Back Arrow */
+
+.back-arrow {
+
+  width:40px;
+
+  height:40px;
+
+  border:none;
+
+  background:white;
+
+  border-radius:10px;
+
+  font-size:22px;
+
+  cursor:pointer;
+
+  margin-bottom:20px;
+
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+
+}
+
+
+.back-arrow:hover {
+
+  background:#eff6ff;
+
+}
+
+
+
+/* Form Container */
+
+.form-card {
+
+  background:white;
+
+  max-width:1000px;
+
+  padding:35px;
+
+  border-radius:20px;
+
+  box-shadow:0 5px 25px rgba(0,0,0,0.06);
+
+}
+
+
+
+/* Header */
+
+.form-header h1 {
+
+  margin:0;
+
+  font-size:28px;
+
+  color:#0f172a;
+
+}
+
+
+.form-header p {
+
+  margin-top:8px;
+
+  margin-bottom:30px;
+
+  color:#64748b;
+
+}
+
+
+
+/* Form Grid */
+
+.form-grid {
+
+  display:grid;
+
+  grid-template-columns:repeat(2,1fr);
+
+  gap:22px;
+
+}
+
+
+
+.form-group {
+
+  display:flex;
+
+  flex-direction:column;
+
+}
+
+
+
+.form-group.full {
+
+  grid-column:1 / -1;
+
+}
+
+
+
+/* Labels */
+
+label {
+
+  margin-bottom:8px;
+
+  color:#334155;
+
+  font-size:14px;
+
+  font-weight:600;
+
+}
+
+
+
+/* Inputs */
+
+input,
+
+select,
+
+textarea {
+
+  padding:14px;
+
+  border-radius:12px;
+
+  border:1px solid #e2e8f0;
+
+  outline:none;
+
+  font-size:15px;
+
+  background:white;
+
+}
+
+
+
+input:focus,
+
+select:focus,
+
+textarea:focus {
+
+  border-color:#2563eb;
+
+}
+
+
+
+textarea {
+
+  height:100px;
+
+  resize:none;
+
+}
+
+
+
+/* Buttons Area */
+
+.form-actions {
+
+  display:flex;
+
+  justify-content:flex-end;
+
+  gap:15px;
+
+  margin-top:35px;
+
+}
+
+
+
+/* Cancel Button */
+
+.cancel-btn {
+
+  padding:13px 25px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:#e2e8f0;
+
+  color:#334155;
+
+  cursor:pointer;
+
+  font-size:15px;
+
+}
+
+
+
+.cancel-btn:hover {
+
+  background:#cbd5e1;
+
+}
+
+
+
+/* Save Button */
+
+.save-btn {
+
+  padding:13px 25px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:#2563eb;
+
+  color:white;
+
+  cursor:pointer;
+
+  font-size:15px;
+
+}
+
+
+
+.save-btn:hover {
+
+  background:#1d4ed8;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:800px){
+
+
+.form-grid {
+
+  grid-template-columns:1fr;
+
+}
+
+
+.form-card {
+
+  padding:20px;
+
+}
+
+
+}
